@@ -1,21 +1,17 @@
-# Button-effect
+# Button
 
-A small static HTML/CSS demo featuring a centered button with a colorful animated glow on hover and a distinct pressed state.
+One button and one stylesheet, made to practise a hover glow.
 
-## Features
+## What it does
 
-- Displays a single button labeled “Hello word” on a dark background.
-- Centers the button in the page using CSS flexbox.
-- Reveals a blurred, multicolor gradient glow when the button is hovered; the gradient animates continuously.
-- Changes the button background and text color while it is active (pressed).
+- A single button labelled "Hello word", centred on a dark page.
+- On hover, a blurred multicolour glow appears behind it and keeps moving.
+- While pressed, the button changes its background and text colour.
 
-## Technologies
+## Built with
 
-- HTML (`index.htm`)
-- CSS (`style.css`), including pseudo-elements, a keyframe animation, and hover/active states
+HTML and CSS: a pseudo-element, a keyframe animation, and hover and active states. No JavaScript.
 
-No JavaScript, package manifest, or build configuration is present in the inspected project files.
+## How to run it
 
-## Run
-
-Open `index.htm` directly in a web browser. The page loads `style.css` from the same directory.
+Open `index.htm` in a browser and hover the button.
